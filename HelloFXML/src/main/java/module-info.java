@@ -27,6 +27,7 @@
 module hellofxml {
     requires javafx.controls;
     requires javafx.fxml;
+    requires us.hebi.graalvm.reachability.annotations;
 
     opens hellofx to javafx.fxml;
 

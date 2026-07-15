@@ -28,13 +28,15 @@ package com.gluonhq.samples.beacons;
 
 import com.gluonhq.attach.util.Constants;
 import com.gluonhq.charm.glisten.application.AppManager;
-import com.gluonhq.samples.beacons.views.AppViewManager;
 import com.gluonhq.charm.glisten.visual.Swatch;
+import com.gluonhq.samples.beacons.views.AppViewManager;
 import javafx.application.Application;
 import javafx.scene.Scene;
 import javafx.scene.image.Image;
 import javafx.stage.Stage;
+import us.hebi.graalvm.reachability.annotations.ReachableFxResources;
 
+@ReachableFxResources("style.css")
 public class Beacons extends Application {
 
     private final AppManager appManager = AppManager.initialize(this::postInit);

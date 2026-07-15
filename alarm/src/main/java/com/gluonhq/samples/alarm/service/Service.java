@@ -41,6 +41,7 @@ import javafx.application.Platform;
 import javafx.beans.property.ListProperty;
 import javafx.beans.property.SimpleListProperty;
 import javafx.collections.FXCollections;
+import us.hebi.graalvm.reachability.annotations.Reachable;
 
 import javax.annotation.PostConstruct;
 import javax.inject.Singleton;
@@ -48,6 +49,7 @@ import java.util.List;
 import java.util.stream.Collectors;
 
 @Singleton
+@Reachable(resources = "*.png")
 public class Service {
 
     private static final String EVENTS = "events-v1";

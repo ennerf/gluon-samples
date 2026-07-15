@@ -43,6 +43,7 @@ module com.gluonhq.samples.cloudfirststorage {
     requires java.json;
     requires java.annotation;
     requires afterburner.mfx;
+    requires us.hebi.graalvm.reachability.annotations;
 
     exports com.gluonhq.samples.cloudfirst;
     exports com.gluonhq.samples.cloudfirst.model to afterburner.mfx;

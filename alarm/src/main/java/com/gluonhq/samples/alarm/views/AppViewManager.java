@@ -34,12 +34,19 @@ import com.gluonhq.charm.glisten.control.Avatar;
 import com.gluonhq.charm.glisten.control.NavigationDrawer;
 import com.gluonhq.charm.glisten.visual.MaterialDesignIcon;
 import javafx.scene.image.Image;
+import us.hebi.graalvm.reachability.annotations.Reachable;
+import us.hebi.graalvm.reachability.annotations.ReachableFxView;
 
 import java.util.Locale;
 import java.util.ResourceBundle;
 
 import static com.gluonhq.charm.glisten.afterburner.AppView.Flag.*;
 
+@ReachableFxView("alarm")
+@ReachableFxView("events")
+@Reachable(bundles = {
+        "/com.gluonhq.samples.alarm.drawer",
+})
 public class AppViewManager {
 
     private static final AppViewRegistry REGISTRY = new AppViewRegistry();

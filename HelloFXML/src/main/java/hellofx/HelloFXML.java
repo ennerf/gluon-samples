@@ -31,10 +31,14 @@ import javafx.fxml.FXMLLoader;
 import javafx.scene.Scene;
 import javafx.scene.layout.AnchorPane;
 import javafx.stage.Stage;
+import us.hebi.graalvm.reachability.annotations.ReachableFxResources;
+import us.hebi.graalvm.reachability.annotations.ReachableFxView;
 
 import java.io.IOException;
 import java.util.ResourceBundle;
 
+@ReachableFxView("hello")
+@ReachableFxResources("style.css")
 public class HelloFXML extends Application {
 
     @Override

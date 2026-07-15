@@ -34,6 +34,8 @@ import com.gluonhq.charm.glisten.control.Avatar;
 import com.gluonhq.charm.glisten.control.NavigationDrawer;
 import com.gluonhq.charm.glisten.visual.MaterialDesignIcon;
 import javafx.scene.image.Image;
+import us.hebi.graalvm.reachability.annotations.Reachable;
+import us.hebi.graalvm.reachability.annotations.ReachableFxView;
 
 import java.util.Locale;
 
@@ -41,6 +43,8 @@ import static com.gluonhq.charm.glisten.afterburner.AppView.Flag.HOME_VIEW;
 import static com.gluonhq.charm.glisten.afterburner.AppView.Flag.SHOW_IN_DRAWER;
 import static com.gluonhq.charm.glisten.afterburner.AppView.Flag.SKIP_VIEW_STACK;
 
+@Reachable(resources = "/icon.png")
+@ReachableFxView("main")
 public class AppViewManager {
 
     private static final AppViewRegistry REGISTRY = new AppViewRegistry();
