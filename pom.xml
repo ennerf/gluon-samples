@@ -21,7 +21,7 @@
         <javafx.maven.plugin.version>0.0.8</javafx.maven.plugin.version>
         <gluonfx.maven.plugin.version>1.0.29</gluonfx.maven.plugin.version>
         <gluonfx.target>host</gluonfx.target>
-        <reachability.version>1.0-SNAPSHOT</reachability.version>
+        <reachability.version>1.0.0-RC1</reachability.version>
     </properties>
 
     <modules>
